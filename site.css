@@ -3,4 +3,9 @@
 .pvb::before{content:"";width:8px;height:8px;border-radius:50%;background:#E21B2B}.pvb button{border:0;background:#F1F6ED;color:#12261A;width:26px;height:26px;border-radius:50%;font:500 15px/1 Poppins,sans-serif;cursor:pointer;padding:0}
 @media(max-width:760px){.pvb{left:10px;bottom:84px;font-size:12px;padding:7px 7px 7px 13px}}
 .pvc{display:flex;gap:10px;align-items:center;font:400 14.5px/1.4 Poppins,sans-serif}.pvc input{width:22px;height:22px;accent-color:#17733A;margin:0;flex:none}
+.ep .ep-form .et_pb_contact_form{display:flex;flex-wrap:wrap}
+.ep .ep-form .et_pb_contact_field{float:none!important;clear:none!important;width:100%!important;box-sizing:border-box}
+.ep .ep-form .et_pb_contact_field_half{width:50%!important}.ep .ep-form .et_contact_bottom_container,.ep .ep-form .pvm{width:100%;box-sizing:border-box}.ep .ep-form .pvm{margin-left:3%}
+.ep .ep-form .pvc input{display:inline-block!important;visibility:visible!important;opacity:1!important;position:static!important;-webkit-appearance:auto;appearance:auto}
+@media(max-width:760px){.ep .ep-form .et_pb_contact_field_half{width:100%!important}}
 .pvm{background:#E3EFDD;color:#12261A;border-radius:14px;padding:14px 16px;margin:0 0 14px;font:500 14.5px/1.5 Poppins,sans-serif}
